@@ -1,0 +1,14 @@
+todoapp
+todoapp.exe
+
+*.swp
+*.swo
+*~
+.DS_Store
+*.tmp
+
+.vscode/
+.idea/
+*.iml
+
+*.log
